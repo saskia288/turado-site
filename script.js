@@ -638,6 +638,17 @@ const artworks = [
     description: ""
   },
 
+   
+  {
+    id: "la-vie-apres-elon-musk",
+    category: "printmaking",
+    type: "image",
+    title: "La vie après Elon Musk",
+    medium: "Linocut on paper",
+    src: "works/lavieapresmusk.jpeg",
+    description: ""
+  },
+
 ];
 
 /* =========================================
