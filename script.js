@@ -639,15 +639,30 @@ const artworks = [
   },
 
    
+
   {
     id: "la-vie-apres-elon-musk",
     category: "printmaking",
-    type: "image",
     title: "La vie après Elon Musk",
+    year: "2026",
     medium: "Linocut on paper",
     src: "works/lavieapresmusk.jpeg",
-    description: ""
+    description:
+      ""
   },
+
+
+  {
+    id: "morphes-ice-blue",
+    category: "printmaking",
+    title: "Morphes — Ice Blue",
+    year: "2026",
+    medium: "Linocut on textile",
+    src: "works/morphesiceblue.jpeg",
+    description:
+      ""
+  },
+   
 
 ];
 
