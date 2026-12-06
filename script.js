@@ -639,7 +639,6 @@ const artworks = [
   },
 
    
-
   {
     id: "la-vie-apres-elon-musk",
     category: "printmaking",
