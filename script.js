@@ -1,5 +1,5 @@
 /* =========================================
-   TURA_DÓ — PORTFOLIO
+   ENKUZENI — PORTFOLIO
    ========================================= */
 
 
@@ -387,7 +387,7 @@ const artworks = [
 
   {
     id: "emergent-forms",
-    category: "Poster Prototypes",
+    category: "poster prototypes",
     type: "video",
     title: "Emergent Forms",
     year: "2026",
